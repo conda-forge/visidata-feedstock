@@ -1,6 +1,6 @@
 {% set name = "visidata" %}
-{% set version = "3.3" %}
-{% set sha256 = "a94f4e398477e038541849cf4df1d1f2efc399da544d77db189bdb7f2fc014c4" %}
+{% set version = "3.5.1" %}
+{% set sha256 = "28bbf2a0af8273a7b073813ddc8d58a6d16a6fb7ada3ca62aba40177e74ff3e8" %}
 
 package:
   name: {{ name|lower }}
